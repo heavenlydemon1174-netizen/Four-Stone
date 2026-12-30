@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "fourstones",
+  "version": "${version}",
+  "name": "Four Stones of Power",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["id.fourstones.FourStones"],
+    "client": ["id.fourstones.client.FourStonesClient"]
+  },
+  "mixins": ["fourstones.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "java": ">=17", "fabric-api": "*" }
+}
